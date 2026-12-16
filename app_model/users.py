@@ -18,7 +18,7 @@ def is_valid_hash(password, hashed):
 def add_user(conn, user_name, password):
     """Add a new user to the database."""
     curr = conn.cursor()
-    curr.execute("INSERT INTO users (username, password_hash) VALUES (?, ?)", (user_name, generate_hash(password)))
+    curr.execute("INSERT INTO users (username, password) VALUES (?, ?)", (user_name, generate_hash(password)))
     conn.commit()
 
 def register_user(conn, username, password):
