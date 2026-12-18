@@ -7,7 +7,7 @@ URL = "https://disease.sh/v3/covid-19/countries"
 PARAMS = {}
 RECORDS_KEY = None  
 RENAME = {}
-KEEP = ["country", "continent", "cases", "deaths", "population"]     # <- your columns
+KEEP = ["country", "continent", "cases", "deaths", "population"]     # <-  columns
 MUST_HAVE = ["cases", "continent"]
 
 def get_data(url, params):
